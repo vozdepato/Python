@@ -1,0 +1,10 @@
+nome = input("Digite seu nome: ")
+idade = int(input("Digite sua idade: "))
+cidade = input("Qual cidade quer morar?: ")
+idade_em_10_anos = idade + 10
+profissao = input("Qual profissão quer ter?:").lower()
+print()
+print("Olá,", nome)
+print("Hoje você tem", idade, "anos")
+print("Daqui a 10 anos você terá", idade_em_10_anos, "anos")
+print ("Então quando tiver", idade_em_10_anos,"anos, você será", profissao, "caso se dedique o suficiente e também quer morar em",cidade,", lá é uma ótima cidade de se morar!")
